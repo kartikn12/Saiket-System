@@ -1,0 +1,26 @@
+WORD COUNT ANALYSIS
+========================================
+
+Total Lines      : 5
+Total Words      : 23
+Total Characters : 150
+
+Word Frequency
+------------------------------
+python          5
+is              3
+easy            1
+to              1
+learn           1
+powerful        1
+programming     1
+in              1
+fun             1
+helps           1
+us              1
+build           1
+applications    1
+learning        1
+improves        1
+coding          1
+skills          1
